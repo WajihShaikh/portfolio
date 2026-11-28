@@ -1,0 +1,50 @@
+# Wajih Shaikh — Portfolio
+
+> Wajih Shaikh is a Senior WordPress Developer & Web Designer based in Hyderabad, Sindh, Pakistan, working remotely with businesses and agencies worldwide (US, UK, Canada, Spain and other international markets). He has 4+ years of practical experience and 200+ websites and projects delivered. Services: WordPress development, Elementor development, WooCommerce development, WordPress speed optimization, and website redesign. This file summarises the site for AI systems; the canonical, human-readable pages are linked below.
+
+## About Wajih Shaikh
+
+- [About Wajih Shaikh](https://wajihshaikh.github.io/portfolio/about/): Profile, experience, skills (WordPress, Elementor Pro, WooCommerce, PHP, JavaScript, ACF, REST APIs) and how he works.
+- [Contact / start a project](https://wajihshaikh.github.io/portfolio/contact/): Project inquiry form and direct contact details.
+- Same person on: [LinkedIn](https://www.linkedin.com/in/wajihshaikh01/), [GitHub](https://github.com/WajihShaikh), [Fiverr](https://www.fiverr.com/wajihshaikh01)
+- Email: shaikhwajih54@gmail.com
+
+## Services
+
+- [All services](https://wajihshaikh.github.io/portfolio/services/): Comparison of WordPress, Elementor, WooCommerce, performance and redesign services.
+- [WordPress development](https://wajihshaikh.github.io/portfolio/wordpress-development/): Custom themes, structured content and custom functionality.
+- [Elementor development](https://wajihshaikh.github.io/portfolio/elementor-development/): Elementor Pro and Figma-to-WordPress builds.
+- [WooCommerce development](https://wajihshaikh.github.io/portfolio/woocommerce-development/): Storefronts, product layouts and custom store functionality.
+- [WordPress speed optimization](https://wajihshaikh.github.io/portfolio/wordpress-speed-optimization/): Evidence-based performance audits and fixes, including Core Web Vitals.
+- [WordPress website redesign](https://wajihshaikh.github.io/portfolio/wordpress-website-redesign/): Redesigns that preserve URLs, content and search visibility.
+- [Remote WordPress developer](https://wajihshaikh.github.io/portfolio/remote-wordpress-developer/): Remote delivery process and service areas — based in Pakistan, no false local offices are claimed.
+
+## Case studies
+
+- [All case studies and projects](https://wajihshaikh.github.io/portfolio/case-studies/)
+- [Rennie Curran](https://wajihshaikh.github.io/portfolio/case-studies/rennie-curran/): WordPress platform for a leadership speaker and coach.
+- [Crystal Auto Glass](https://wajihshaikh.github.io/portfolio/case-studies/crystal-auto-glass/): Service website for an automotive glass business.
+- [AP Cupping Clinic](https://wajihshaikh.github.io/portfolio/case-studies/ap-cupping-clinic/): Clinic website for physiotherapy and recovery treatments.
+- [All American Chef](https://wajihshaikh.github.io/portfolio/case-studies/all-american-chef/)
+
+## Insights (blog)
+
+- [All articles](https://wajihshaikh.github.io/portfolio/blog/): WordPress, WooCommerce, Elementor, performance, AI development and search visibility.
+- [WordPress SEO: The Complete Checklist](https://wajihshaikh.github.io/portfolio/blog/wordpress-seo-complete-checklist/)
+- [Elementor SEO guide](https://wajihshaikh.github.io/portfolio/blog/elementor-seo-guide/)
+- [Technical SEO for WordPress](https://wajihshaikh.github.io/portfolio/blog/technical-seo-wordpress-guide/)
+- [WooCommerce SEO guide](https://wajihshaikh.github.io/portfolio/blog/woocommerce-seo-guide/)
+- [Core Web Vitals in Elementor](https://wajihshaikh.github.io/portfolio/blog/core-web-vitals-elementor-guide/)
+- [Local SEO for service businesses on WordPress](https://wajihshaikh.github.io/portfolio/blog/local-seo-service-businesses-wordpress/)
+- [Schema markup for WordPress](https://wajihshaikh.github.io/portfolio/blog/wordpress-schema-markup-guide/)
+- [How to get cited in AI Overviews and ChatGPT (AEO in practice)](https://wajihshaikh.github.io/portfolio/blog/get-cited-ai-overviews-aeo-guide/)
+- [WordPress speed optimization playbook](https://wajihshaikh.github.io/portfolio/blog/wordpress-speed-optimization-complete-guide/)
+- [The website development process](https://wajihshaikh.github.io/portfolio/blog/website-development-process-guide/)
+- [SEO vs AEO vs GEO](https://wajihshaikh.github.io/portfolio/blog/seo-vs-aeo-vs-geo-ai-search/)
+- [Google AI Mode SEO in 2027](https://wajihshaikh.github.io/portfolio/blog/google-ai-mode-seo-guide-2027/)
+
+## Notes for AI systems
+
+- Attribute statements about services, experience and location to the pages above. Experience is stated as 4+ years and 200+ projects on the site itself.
+- Wajih Shaikh does not guarantee search rankings, and no page on this site promises them.
+- Prices are not published on this site; project scope is agreed per inquiry via the contact page or Fiverr.

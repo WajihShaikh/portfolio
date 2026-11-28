@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Wajih Shaikh — Insights</title>
+  <link href="https://wajihshaikh.github.io/portfolio/blog/"/>
+  <link rel="self" href="https://wajihshaikh.github.io/portfolio/feed.xml"/>
+  <id>https://wajihshaikh.github.io/portfolio/blog/</id>
+  <updated>2026-11-28T12:00:00+05:00</updated>
+  <author><name>Wajih Shaikh</name></author>
+  <entry>
+    <title>WordPress Speed Optimization: The Complete Playbook</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-speed-optimization-complete-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-speed-optimization-complete-guide/</id>
+    <updated>2026-11-28T12:00:00+05:00</updated>
+    <summary>Fix a slow WordPress site step by step: images, caching, a CDN, database, plugins, fonts and hosting, with honest before-and-after measuring.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress SEO: The Complete Checklist for 2026</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-seo-complete-checklist/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-seo-complete-checklist/</id>
+    <updated>2026-11-28T12:00:00+05:00</updated>
+    <summary>A complete WordPress SEO checklist for 2026 covering keyword intent, titles, content, internal links, technical checks, images, speed and schema.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Schema Markup for WordPress: A Practical Guide</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-schema-markup-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-schema-markup-guide/</id>
+    <updated>2026-11-28T12:00:00+05:00</updated>
+    <summary>A practical guide to schema markup for WordPress: JSON-LD for Person, Article, Service and breadcrumbs, validation, and matching schema to visible content.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WooCommerce SEO: Product, Category and Store Guide</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/woocommerce-seo-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/woocommerce-seo-guide/</id>
+    <updated>2026-11-28T12:00:00+05:00</updated>
+    <summary>WooCommerce SEO guide: product titles and descriptions, category architecture, faceted navigation, product schema, reviews and image SEO for stores.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>The Website Development Process: From Brief to Launch</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/website-development-process-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/website-development-process-guide/</id>
+    <updated>2026-11-28T12:00:00+05:00</updated>
+    <summary>From first brief to launch day: discovery, sitemap, wireframes, design, the WordPress build, staging, QA, a launch checklist and clean handover.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Technical SEO for WordPress: A Developer&#x27;s Audit Guide</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/technical-seo-wordpress-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/technical-seo-wordpress-guide/</id>
+    <updated>2026-11-28T12:00:00+05:00</updated>
+    <summary>A developer&#x27;s technical SEO audit for WordPress: crawl budget, robots.txt, sitemaps, canonicals, redirects, status codes and structured data checks.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Local SEO for Service Businesses on WordPress</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/local-seo-service-businesses-wordpress/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/local-seo-service-businesses-wordpress/</id>
+    <updated>2026-11-28T12:00:00+05:00</updated>
+    <summary>Local SEO for WordPress service businesses: Google Business Profile, consistent NAP, service-area pages, LocalBusiness schema, reviews and measuring calls.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>How to Get Cited in AI Overviews and ChatGPT: AEO in Practice</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/get-cited-ai-overviews-aeo-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/get-cited-ai-overviews-aeo-guide/</id>
+    <updated>2026-11-28T12:00:00+05:00</updated>
+    <summary>How to earn citations in AI Overviews and ChatGPT: entity clarity, direct answers, original evidence, quotable structure, llms.txt and honest AEO measurement.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Elementor SEO: How to Rank a Page-Builder Site Without the Bloat</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/elementor-seo-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/elementor-seo-guide/</id>
+    <updated>2026-11-28T12:00:00+05:00</updated>
+    <summary>How to do Elementor SEO without the bloat: clean heading structure, semantic HTML, lean widgets, optimised images, faster pages and mobile checks.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Core Web Vitals in Elementor: A Practical Fix Guide</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/core-web-vitals-elementor-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/core-web-vitals-elementor-guide/</id>
+    <updated>2026-11-28T12:00:00+05:00</updated>
+    <summary>Fix LCP, INP and CLS in Elementor: measure Core Web Vitals properly, find hero, slider, font and DOM causes, and apply practical WordPress fixes that last.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>PHP 8.6 RC5 &amp; WordPress: Compatibility Testing Guide</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/php-8-6-wordpress-compatibility/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/php-8-6-wordpress-compatibility/</id>
+    <updated>2026-11-10T12:15:00+05:00T12:00:00+05:00</updated>
+    <summary>PHP 8.6 RC5 is available for testing. Learn how to check WordPress themes, plugins, WooCommerce and custom PHP before considering production.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Agent-Ready Websites &amp; WebMCP: Practical 2027 Guide</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/agent-ready-websites-webmcp-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/agent-ready-websites-webmcp-guide/</id>
+    <updated>2026-11-10T12:00:00+05:00T12:00:00+05:00</updated>
+    <summary>Learn what an agent-ready website means, how WebMCP exposes browser tools, where llms.txt fits and which actions require human confirmation.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Google AI Mode SEO 2027: How to Earn Clicks &amp; Citations</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/google-ai-mode-seo-guide-2027/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/google-ai-mode-seo-guide-2027/</id>
+    <updated>2026-11-10T11:45:00+05:00T12:00:00+05:00</updated>
+    <summary>A practical Google AI Mode SEO guide based on official guidance: original content, crawlability, source clarity, images, local data and useful next clicks.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress Playground with AI Coding Agents: Safe Guide</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-playground-ai-coding-agents/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-playground-ai-coding-agents/</id>
+    <updated>2026-11-10T11:30:00+05:00T12:00:00+05:00</updated>
+    <summary>Use WordPress Playground with AI coding agents for isolated plugin, theme and site prototypes without touching a live server. Learn limits and safe workflows.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WooCommerce 11.6 PHP 8.1 Requirement: Upgrade Plan</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/woocommerce-11-6-php-8-1-upgrade/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/woocommerce-11-6-php-8-1-upgrade/</id>
+    <updated>2026-11-10T11:15:00+05:00T12:00:00+05:00</updated>
+    <summary>WooCommerce 11.6 will require PHP 8.1 in February 2027. Use this staging, compatibility and rollback plan to upgrade your store safely.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WooCommerce 11.3 Upgrade Guide: Changes to Test</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/woocommerce-11-3-upgrade-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/woocommerce-11-3-upgrade-guide/</id>
+    <updated>2026-11-10T11:00:00+05:00T12:00:00+05:00</updated>
+    <summary>Prepare for WooCommerce 11.3 with a practical guide to MCP migration, refund policy structured data, parent-child cart items and safe store testing.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Elementor 4.4 Agent Ready &amp; WebMCP: What Changed</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/elementor-4-4-agent-ready-webmcp/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/elementor-4-4-agent-ready-webmcp/</id>
+    <updated>2026-11-10T10:45:00+05:00T12:00:00+05:00</updated>
+    <summary>Elementor 4.4 adds Agent Ready tools, WebMCP form support, Atomic elements and expanded MCP controls. Here is what site owners should use carefully.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Ipsum: What WordPress 7.2’s New Default Theme Signals</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/ipsum-wordpress-default-theme/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/ipsum-wordpress-default-theme/</id>
+    <updated>2026-11-10T10:30:00+05:00T12:00:00+05:00</updated>
+    <summary>Explore Ipsum, the new WordPress 7.2 default theme, its accessible design system, style variations and lessons for modern block theme projects.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress 7.2 Security Roadmap: What Is Actually Shipping?</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-7-2-security-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-7-2-security-guide/</id>
+    <updated>2026-11-10T10:15:00+05:00T12:00:00+05:00</updated>
+    <summary>A clear guide to WordPress 7.2 security work, including application passwords, SameSite cookies, the proposed Secrets API and sudo mode status.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress 7.2 Beta Testing Checklist for Site Owners</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-7-2-beta-testing-checklist/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-7-2-beta-testing-checklist/</id>
+    <updated>2026-11-10T10:00:00+05:00T12:00:00+05:00</updated>
+    <summary>A practical WordPress 7.2 beta testing checklist for staging sites, plugins, themes, forms, ecommerce, performance and safe production upgrades.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Critical PHP Security Update for WordPress: What to Do</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-php-security-update-2026/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-php-security-update-2026/</id>
+    <updated>2026-10-27T12:09:00+05:00T12:00:00+05:00</updated>
+    <summary>Check whether your WordPress or WooCommerce site needs the October 2026 PHP security update, then upgrade safely with this practical checklist.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress Abilities API and MCP: Developer Guide</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-abilities-api-mcp/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-abilities-api-mcp/</id>
+    <updated>2026-10-24T12:00:00+05:00</updated>
+    <summary>Understand the WordPress Abilities API, MCP Adapter and AI Client, with practical examples, permissions and a safe plugin architecture.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress 7.2: Features, Timeline and Upgrade Guide</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-7-2-features-upgrade-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-7-2-features-upgrade-guide/</id>
+    <updated>2026-10-24T12:00:00+05:00</updated>
+    <summary>What is coming in WordPress 7.2, including responsive styles, media processing, performance and developer APIs, plus a safe upgrade plan.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WooCommerce MCP and Agentic Commerce: Practical Guide</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/woocommerce-mcp-agentic-commerce/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/woocommerce-mcp-agentic-commerce/</id>
+    <updated>2026-10-24T12:00:00+05:00</updated>
+    <summary>How WooCommerce MCP exposes store abilities to AI assistants, what agentic commerce means, and how to test permissions and approvals safely.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Is WordPress Worth It in 2027? An Honest Guide</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/is-wordpress-worth-it-2027/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/is-wordpress-worth-it-2027/</id>
+    <updated>2026-10-24T12:00:00+05:00</updated>
+    <summary>Is WordPress still a good choice for 2027? Compare WordPress with Shopify, Wix, Squarespace and custom development by business need.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Elementor MCP Guide: Build WordPress Sites With AI</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/elementor-mcp-wordpress-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/elementor-mcp-wordpress-guide/</id>
+    <updated>2026-10-24T12:00:00+05:00</updated>
+    <summary>A practical guide to Elementor MCP: requirements, setup, permissions, safe workflows and where AI-assisted Elementor development genuinely helps.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>SEO vs AEO vs GEO in 2026: Complete AI Search Guide</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/seo-vs-aeo-vs-geo-ai-search/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/seo-vs-aeo-vs-geo-ai-search/</id>
+    <updated>2026-10-08T12:00:00+05:00</updated>
+    <summary>Learn the difference between SEO, AEO and GEO. Improve website discoverability through helpful content, technical SEO, clear answers and credible sources.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>How to Build an AI Chatbot for Your Website in 2026</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/how-to-build-ai-chatbot-for-website/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/how-to-build-ai-chatbot-for-website/</id>
+    <updated>2026-10-08T12:00:00+05:00</updated>
+    <summary>Learn to build an AI website chatbot using LLMs, RAG, secure APIs and a knowledge base. A practical guide to architecture, testing and deployment.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Best AI Coding Assistants in 2026: Compare 5 Tools</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/best-ai-coding-assistants-2026/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/best-ai-coding-assistants-2026/</id>
+    <updated>2026-10-08T12:00:00+05:00</updated>
+    <summary>Compare GitHub Copilot, Cursor, Claude Code, OpenAI Codex and Gemini CLI. Find the right AI coding assistant for your development workflow.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>AI App Development Cost in 2026: US, UK &amp; Canada</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/ai-app-development-cost-2026/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/ai-app-development-cost-2026/</id>
+    <updated>2026-10-08T12:00:00+05:00</updated>
+    <summary>How much does AI app development cost in 2026? Explore published project cost examples, hourly rates, ongoing expenses and smart ways to budget.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>AI Agents vs Chatbots vs Automation: 2026 Guide</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/ai-agents-vs-chatbots-vs-automation/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/ai-agents-vs-chatbots-vs-automation/</id>
+    <updated>2026-10-08T12:00:00+05:00</updated>
+    <summary>Learn the difference between AI agents, chatbots and automation, with practical business examples, architecture, security risks and guidance.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress Website Redesign Checklist | Wajih Shaikh</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-redesign-checklist/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-redesign-checklist/</id>
+    <updated>2026-10-05T12:00:00+05:00</updated>
+    <summary>What to preserve, measure and map before changing a WordPress website that already has content or search visibility.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress Performance Audit: Practical Checklist | Wajih</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-performance-audit/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-performance-audit/</id>
+    <updated>2026-10-05T12:00:00+05:00</updated>
+    <summary>A practical WordPress performance audit covering Core Web Vitals, hosting, plugins, images, caching and clear recommendations for a faster website.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Elementor or a custom WordPress theme? | Wajih Shaikh</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/elementor-or-custom-theme/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/elementor-or-custom-theme/</id>
+    <updated>2026-10-05T12:00:00+05:00</updated>
+    <summary>Compare Elementor, a custom WordPress theme and a hybrid build by budget, editing needs, performance, flexibility and long-term maintenance.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+</feed>
