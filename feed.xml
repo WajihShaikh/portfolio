@@ -4,8 +4,248 @@
   <link href="https://wajihshaikh.github.io/portfolio/blog/"/>
   <link rel="self" href="https://wajihshaikh.github.io/portfolio/feed.xml"/>
   <id>https://wajihshaikh.github.io/portfolio/blog/</id>
-  <updated>2026-11-28T12:00:00+05:00</updated>
+  <updated>2026-12-14T12:00:00+05:00</updated>
   <author><name>Wajih Shaikh</name></author>
+  <entry>
+    <title>WordPress Caching Explained: Page, Object and Browser Cache</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-caching-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-caching-guide/</id>
+    <updated>2026-12-14T12:00:00+05:00</updated>
+    <summary>A practical guide to WordPress page, object and browser caching — how the layers differ, what never to cache, and how to troubleshoot stale pages.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress User Roles and Permissions: A Security Guide</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-user-roles-permissions-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-user-roles-permissions-guide/</id>
+    <updated>2026-12-14T12:00:00+05:00</updated>
+    <summary>How WordPress roles and capabilities really work, how to apply least privilege, create custom roles safely, and audit user accounts regularly.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Elementor Theme Builder: Headers, Footers and Templates Done Right</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/elementor-theme-builder-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/elementor-theme-builder-guide/</id>
+    <updated>2026-12-14T12:00:00+05:00</updated>
+    <summary>A practical Theme Builder workflow for headers, footers, single posts and archives, with display-condition rules that prevent overlap and maintenance headaches.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress Child Themes: When You Need One and How to Build It</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-child-theme-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-child-theme-guide/</id>
+    <updated>2026-12-14T12:00:00+05:00</updated>
+    <summary>A clear guide to child themes: when they protect your customisations, when they are unnecessary, and how to build, enqueue and maintain one correctly.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Google Business Profile for WordPress Sites: Local Visibility Guide</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/google-business-profile-wordpress-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/google-business-profile-wordpress-guide/</id>
+    <updated>2026-12-14T12:00:00+05:00</updated>
+    <summary>A practical guide to connecting Google Business Profile with WordPress: categories, services, reviews, photos, NAP details and local landing pages.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress Redirects: 301s, Chains and Migration Mistakes to Avoid</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-redirects-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-redirects-guide/</id>
+    <updated>2026-12-14T12:00:00+05:00</updated>
+    <summary>A practical WordPress redirects guide covering 301 and 302 status codes, redirect chains, loops, migrations, plugin options and post-launch checks.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>What Is llms.txt? An Honest Guide for WordPress and AI Visibility</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/llms-txt-guide-ai-visibility/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/llms-txt-guide-ai-visibility/</id>
+    <updated>2026-12-14T12:00:00+05:00</updated>
+    <summary>A clear, honest guide to llms.txt for WordPress: what belongs in the file, how to publish it, and why it is not a shortcut to AI citations.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress Contact Forms That Convert: Fields, Spam and Follow-Up</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-contact-form-optimization-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-contact-form-optimization-guide/</id>
+    <updated>2026-12-14T12:00:00+05:00</updated>
+    <summary>Most contact forms ask too much and follow up too slowly. Here is how to fix fields, spam, privacy copy and the reply workflow in WordPress.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WooCommerce Shipping Zones and Rates: A Practical Setup Guide</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/woocommerce-shipping-zones-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/woocommerce-shipping-zones-guide/</id>
+    <updated>2026-12-14T12:00:00+05:00</updated>
+    <summary>Configure shipping zones, classes, flat rates and free shipping in WooCommerce so customers see clear, accurate delivery costs at checkout.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WooCommerce Emails: Customise Transactional Messages That Sell</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/woocommerce-email-customization-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/woocommerce-email-customization-guide/</id>
+    <updated>2026-12-14T12:00:00+05:00</updated>
+    <summary>Turn WooCommerce order confirmations, shipping notices and account emails into clear, on-brand messages customers trust and act on.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Elementor vs Gutenberg in 2027: Which WordPress Editor Should You Choose?</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/elementor-vs-gutenberg-2027/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/elementor-vs-gutenberg-2027/</id>
+    <updated>2026-12-07T12:00:00+05:00</updated>
+    <summary>Elementor or Gutenberg in 2027? An honest comparison of design freedom, speed, cost and maintenance — plus the hybrid approach I use most in client work.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress Monthly Maintenance Checklist: Keep Your Site Fast and Secure</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-monthly-maintenance-checklist/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-monthly-maintenance-checklist/</id>
+    <updated>2026-12-07T12:00:00+05:00</updated>
+    <summary>The one-hour monthly routine I use for client sites — backups first, updates on staging, security scans and content tidy-up — so small problems stay small.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress Staging Sites: Test Updates Safely Before They Go Live</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-staging-site-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-staging-site-guide/</id>
+    <updated>2026-12-07T12:00:00+05:00</updated>
+    <summary>A staging site is the cheapest insurance a WordPress site can have. How to set one up, test updates properly, and push to live without losing orders.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>E-E-A-T for WordPress: How to Show Experience and Expertise</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-eeat-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-eeat-guide/</id>
+    <updated>2026-12-07T12:00:00+05:00</updated>
+    <summary>E-E-A-T is a quality framework, not a ranking switch. How WordPress sites show real experience and expertise — with evidence, author pages and honest content.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>How to Measure AI Search Traffic: ChatGPT, Perplexity and Gemini Referrals</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/measure-ai-search-traffic/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/measure-ai-search-traffic/</id>
+    <updated>2026-12-07T12:00:00+05:00</updated>
+    <summary>ChatGPT, Perplexity and Gemini send traffic — but not like Google does. Where to find AI referrals in GA4 and server logs, and what the numbers cannot tell you.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Keyword Research for WordPress: A Practical Guide</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-keyword-research-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-keyword-research-guide/</id>
+    <updated>2026-12-07T12:00:00+05:00</updated>
+    <summary>Find the search terms your audience really uses, judge intent and competition honestly, and turn them into a content plan that earns clicks.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WooCommerce Product Page Optimization: Turn Browsers Into Buyers</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/woocommerce-product-page-optimization-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/woocommerce-product-page-optimization-guide/</id>
+    <updated>2026-12-07T12:00:00+05:00</updated>
+    <summary>Clear copy, honest photos, plain delivery details and real reviews — the unglamorous fixes that turn more browsers into buyers.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>How Much Does a WordPress Website Cost in 2027?</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-website-cost-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-website-cost-guide/</id>
+    <updated>2026-12-07T12:00:00+05:00</updated>
+    <summary>WordPress itself is free — so where does the money go? An honest breakdown of hosting, themes, build costs and the ongoing bills owners forget.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress Malware Cleanup: Recover a Hacked Site Step by Step</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-malware-cleanup-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-malware-cleanup-guide/</id>
+    <updated>2026-12-07T12:00:00+05:00</updated>
+    <summary>A calm, methodical recovery for a hacked WordPress site — quarantine, scan, clean, reset access and close the way the attacker got in.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress Database Optimization: Speed Up Your Site Safely</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-database-optimization-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-database-optimization-guide/</id>
+    <updated>2026-12-07T12:00:00+05:00</updated>
+    <summary>Revisions, transients and orphaned plugin data quietly bloat every old WordPress database — here is how to clean it up without breaking the site.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress Multisite Guide: When to Use It (and When Not To)</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-multisite-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-multisite-guide/</id>
+    <updated>2026-11-30T12:00:00+05:00</updated>
+    <summary>One install, many sites — when a WordPress network is the right architecture, and when it becomes a liability. Learn when Multisite earns its keep, when separate installs win, and how to run a network without surprises.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Elementor Pro Forms and Dynamic Content: A Practical Guide</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/elementor-pro-forms-dynamic-content-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/elementor-pro-forms-dynamic-content-guide/</id>
+    <updated>2026-11-30T12:00:00+05:00</updated>
+    <summary>Build forms that convert and templates that fill themselves in — a practical look at two of Elementor Pro's most useful features, from the Form widget to dynamic tags and webhooks.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Custom Post Types and ACF in WordPress: A Practical Guide</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-custom-post-types-acf-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-custom-post-types-acf-guide/</id>
+    <updated>2026-11-30T12:00:00+05:00</updated>
+    <summary>Stop forcing every kind of content into posts and pages — structure it properly with custom post types and custom fields, from registration and field design to templates.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Content SEO for WordPress: Writing That Ranks and Gets Cited</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-content-seo-writing-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-content-seo-writing-guide/</id>
+    <updated>2026-11-30T12:00:00+05:00</updated>
+    <summary>How to write WordPress articles that match search intent, show real expertise and earn citations in AI answers — with clear structure, honest sourcing and regular updates.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Internal Linking for WordPress: A Practical Strategy</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-internal-linking-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-internal-linking-guide/</id>
+    <updated>2026-11-30T12:00:00+05:00</updated>
+    <summary>A practical internal linking strategy for WordPress: hub-and-spoke architecture, descriptive anchor text, orphan fixes and regular link audits.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Image SEO for WordPress: Alt Text, Formats and Speed</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-image-seo-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-image-seo-guide/</id>
+    <updated>2026-11-30T12:00:00+05:00</updated>
+    <summary>Make WordPress images findable and fast: descriptive filenames, honest alt text, modern formats, sensible compression and responsive delivery.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WooCommerce Checkout Optimization: Reduce Abandoned Carts</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/woocommerce-checkout-optimization-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/woocommerce-checkout-optimization-guide/</id>
+    <updated>2026-11-30T12:00:00+05:00</updated>
+    <summary>Most lost sales happen in the last two minutes of the purchase — a form that asks too much, a price that changes, or a page that loads too slowly on a phone. This guide covers the practical fixes: shorter forms, guest checkout, the right payment methods, and a fast mobile experience.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Headless WordPress: When Decoupling Makes Sense</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/headless-wordpress-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/headless-wordpress-guide/</id>
+    <updated>2026-11-30T12:00:00+05:00</updated>
+    <summary>Headless WordPress keeps the editing experience but replaces the theme with a separate front-end app. This guide explains when that trade is worth it — and when a classic WordPress site is the better choice.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress Accessibility: A Practical WCAG Guide</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-accessibility-wcag-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-accessibility-wcag-guide/</id>
+    <updated>2026-11-30T12:00:00+05:00</updated>
+    <summary>Accessibility is how a site behaves for real people: keyboard users, screen-reader users, and anyone on a small screen in bright sunlight. A practical WCAG guide to focus, contrast, alt text, headings, and forms.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress Backups and Disaster Recovery: A Practical Plan</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-backup-disaster-recovery-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-backup-disaster-recovery-guide/</id>
+    <updated>2026-11-30T12:00:00+05:00</updated>
+    <summary>A backup you have never restored is a hope, not a plan. This guide covers what to back up, where to store it, how often, and how to test a restore before you ever need one for real.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
   <entry>
     <title>WordPress Speed Optimization: The Complete Playbook</title>
     <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-speed-optimization-complete-guide/"/>
