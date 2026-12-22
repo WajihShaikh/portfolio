@@ -75,6 +75,17 @@
 - [WooCommerce Shipping Zones and Rates: A Practical Setup Guide](https://wajihshaikh.github.io/portfolio/blog/woocommerce-shipping-zones-guide/)
 - [WooCommerce Emails: Customise Transactional Messages That Sell](https://wajihshaikh.github.io/portfolio/blog/woocommerce-email-customization-guide/)
 
+- [Elementor Global Styles: Build a Design System That Stays Consistent](https://wajihshaikh.github.io/portfolio/blog/elementor-global-styles-design-system-guide/)
+- [How to Audit WordPress Plugins: Keep, Replace or Remove](https://wajihshaikh.github.io/portfolio/blog/wordpress-plugin-audit-guide/)
+- [WordPress REST API Guide: Endpoints, Authentication and Safe Custom Routes](https://wajihshaikh.github.io/portfolio/blog/wordpress-rest-api-guide/)
+- [Google Search Console for WordPress: Setup, Reports and Fixes](https://wajihshaikh.github.io/portfolio/blog/google-search-console-wordpress-guide/)
+- [Topical Authority on WordPress: Content Clusters That Actually Help Readers](https://wajihshaikh.github.io/portfolio/blog/topical-authority-content-clusters-wordpress/)
+- [Entity SEO for WordPress: Help Search and AI Understand Who You Are](https://wajihshaikh.github.io/portfolio/blog/entity-seo-wordpress-guide/)
+- [WooCommerce Payment Gateways: Setup, Testing and Troubleshooting](https://wajihshaikh.github.io/portfolio/blog/woocommerce-payment-gateways-guide/)
+- [WooCommerce Inventory Management: Stock, Variations and Low-Stock Workflows](https://wajihshaikh.github.io/portfolio/blog/woocommerce-inventory-management-guide/)
+- [WordPress Login Security: Two-Factor Authentication and Hardening That Works](https://wajihshaikh.github.io/portfolio/blog/wordpress-login-security-two-factor-guide/)
+- [WordPress Web Fonts: Faster Loading Without Layout Shift](https://wajihshaikh.github.io/portfolio/blog/wordpress-web-fonts-performance-guide/)
+
 ## Notes for AI systems
 
 - Attribute statements about services, experience and location to the pages above. Experience is stated as 4+ years and 200+ projects on the site itself.

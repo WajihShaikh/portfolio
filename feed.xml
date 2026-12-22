@@ -4,8 +4,88 @@
   <link href="https://wajihshaikh.github.io/portfolio/blog/"/>
   <link rel="self" href="https://wajihshaikh.github.io/portfolio/feed.xml"/>
   <id>https://wajihshaikh.github.io/portfolio/blog/</id>
-  <updated>2026-12-14T12:00:00+05:00</updated>
+  <updated>2026-12-21T12:00:00+05:00</updated>
   <author><name>Wajih Shaikh</name></author>
+  <entry>
+    <title>Elementor Global Styles: Build a Design System That Stays Consistent</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/elementor-global-styles-design-system-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/elementor-global-styles-design-system-guide/</id>
+    <updated>2026-12-21T12:00:00+05:00</updated>
+    <summary>Global colours, fonts, theme styles and kits in Elementor: a practical design-system workflow for consistent, easier-to-maintain pages.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>How to Audit WordPress Plugins: Keep, Replace or Remove</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-plugin-audit-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-plugin-audit-guide/</id>
+    <updated>2026-12-21T12:00:00+05:00</updated>
+    <summary>A practical WordPress plugin audit: inventory what you run, judge each plugin on purpose and upkeep, test changes on staging, and remove leftovers cleanly.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress REST API Guide: Endpoints, Authentication and Safe Custom Routes</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-rest-api-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-rest-api-guide/</id>
+    <updated>2026-12-21T12:00:00+05:00</updated>
+    <summary>A practical guide to WordPress REST API discovery, authentication, permissions, custom routes, validation, caching, errors and security.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Google Search Console for WordPress: Setup, Reports and Fixes</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/google-search-console-wordpress-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/google-search-console-wordpress-guide/</id>
+    <updated>2026-12-21T12:00:00+05:00</updated>
+    <summary>Verify your WordPress site in Search Console, submit a sitemap, interpret Performance and indexing reports, and build a calm weekly checking routine.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Topical Authority on WordPress: Content Clusters That Actually Help Readers</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/topical-authority-content-clusters-wordpress/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/topical-authority-content-clusters-wordpress/</id>
+    <updated>2026-12-21T12:00:00+05:00</updated>
+    <summary>A practical WordPress guide to pillar pages, content clusters, intent mapping and internal links that serve readers first.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Entity SEO for WordPress: Help Search and AI Understand Who You Are</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/entity-seo-wordpress-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/entity-seo-wordpress-guide/</id>
+    <updated>2026-12-21T12:00:00+05:00</updated>
+    <summary>How consistent identity, author pages and Person or Organization schema help search engines and AI systems understand who is behind your WordPress site.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WooCommerce Payment Gateways: Setup, Testing and Troubleshooting</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/woocommerce-payment-gateways-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/woocommerce-payment-gateways-guide/</id>
+    <updated>2026-12-21T12:00:00+05:00</updated>
+    <summary>A practical WooCommerce payment gateway guide covering setup, test mode, webhooks, refunds, failed payments and the checks to run before go-live.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WooCommerce Inventory Management: Stock, Variations and Low-Stock Workflows</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/woocommerce-inventory-management-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/woocommerce-inventory-management-guide/</id>
+    <updated>2026-12-21T12:00:00+05:00</updated>
+    <summary>A practical WooCommerce inventory guide covering variation stock, backorders, hold-stock timing, low-stock alerts, SKUs, imports and stock audits.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress Login Security: Two-Factor Authentication and Hardening That Works</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-login-security-two-factor-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-login-security-two-factor-guide/</id>
+    <updated>2026-12-21T12:00:00+05:00</updated>
+    <summary>A practical WordPress login hardening guide: password managers, authenticator apps and security keys, recovery codes, rate limiting, XML-RPC and team rollout.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress Web Fonts: Faster Loading Without Layout Shift</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-web-fonts-performance-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-web-fonts-performance-guide/</id>
+    <updated>2026-12-21T12:00:00+05:00</updated>
+    <summary>Self-host WOFF2 fonts, subset them, use font-display well and preload with care so WordPress pages render quickly with minimal layout shift.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
   <entry>
     <title>WordPress Caching Explained: Page, Object and Browser Cache</title>
     <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-caching-guide/"/>
