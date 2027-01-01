@@ -30,6 +30,16 @@
 ## Insights (blog)
 
 - [All articles](https://wajihshaikh.github.io/portfolio/blog/): WordPress, WooCommerce, Elementor, performance, AI development and search visibility.
+- [Elementor Responsive Design: Breakpoints, Fluid Layouts and Mobile QA](https://wajihshaikh.github.io/portfolio/blog/elementor-responsive-design-breakpoints-guide/)
+- [WordPress Block Patterns: Reusable Layouts Without Page-Builder Lock-In](https://wajihshaikh.github.io/portfolio/blog/wordpress-block-patterns-guide/)
+- [WordPress Migration Guide: Move Hosts or Domains Without Breaking SEO](https://wajihshaikh.github.io/portfolio/blog/wordpress-migration-guide/)
+- [WordPress Content Refresh: Update Old Posts Without Hurting Rankings](https://wajihshaikh.github.io/portfolio/blog/wordpress-content-refresh-guide/)
+- [IndexNow and Bing SEO for WordPress: Faster Discovery Beyond Google](https://wajihshaikh.github.io/portfolio/blog/indexnow-bing-seo-wordpress-guide/)
+- [Local SEO Reviews for WordPress: Earn, Reply and Showcase Trust](https://wajihshaikh.github.io/portfolio/blog/wordpress-local-seo-reviews-guide/)
+- [WooCommerce Taxes Explained: Rates, Classes and Checkout Display](https://wajihshaikh.github.io/portfolio/blog/woocommerce-taxes-guide/)
+- [WooCommerce Subscriptions: Recurring Revenue Without the Headaches](https://wajihshaikh.github.io/portfolio/blog/woocommerce-subscriptions-guide/)
+- [Interaction to Next Paint (INP) on WordPress: Find and Fix Slow Clicks](https://wajihshaikh.github.io/portfolio/blog/wordpress-inp-optimization-guide/)
+- [WordPress Privacy and Cookie Consent: A Practical, Honest Setup](https://wajihshaikh.github.io/portfolio/blog/wordpress-privacy-cookie-consent-guide/)
 - [WordPress SEO: The Complete Checklist](https://wajihshaikh.github.io/portfolio/blog/wordpress-seo-complete-checklist/)
 - [Elementor SEO guide](https://wajihshaikh.github.io/portfolio/blog/elementor-seo-guide/)
 - [Technical SEO for WordPress](https://wajihshaikh.github.io/portfolio/blog/technical-seo-wordpress-guide/)

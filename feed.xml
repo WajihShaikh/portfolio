@@ -4,8 +4,88 @@
   <link href="https://wajihshaikh.github.io/portfolio/blog/"/>
   <link rel="self" href="https://wajihshaikh.github.io/portfolio/feed.xml"/>
   <id>https://wajihshaikh.github.io/portfolio/blog/</id>
-  <updated>2026-12-21T12:00:00+05:00</updated>
+  <updated>2026-12-28T12:00:00+05:00</updated>
   <author><name>Wajih Shaikh</name></author>
+  <entry>
+    <title>Elementor Responsive Design: Breakpoints, Fluid Layouts and Mobile QA</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/elementor-responsive-design-breakpoints-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/elementor-responsive-design-breakpoints-guide/</id>
+    <updated>2026-12-28T12:00:00+05:00</updated>
+    <summary>A practical guide to Elementor breakpoints, fluid layouts, scalable typography and real-device mobile QA.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress Block Patterns: Reusable Layouts Without Page-Builder Lock-In</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-block-patterns-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-block-patterns-guide/</id>
+    <updated>2026-12-28T12:00:00+05:00</updated>
+    <summary>How WordPress block patterns, synced patterns and theme registration create reusable layouts editors can actually maintain.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress Migration Guide: Move Hosts or Domains Without Breaking SEO</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-migration-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-migration-guide/</id>
+    <updated>2026-12-28T12:00:00+05:00</updated>
+    <summary>A practical WordPress migration checklist covering backups, staging, DNS, SSL, redirects and post-launch QA so a host or domain move does not break SEO.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress Content Refresh: Update Old Posts Without Hurting Rankings</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-content-refresh-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-content-refresh-guide/</id>
+    <updated>2026-12-28T12:00:00+05:00</updated>
+    <summary>How to refresh old WordPress posts using Search Console data: update substance, links and titles carefully, keep dates honest, and measure the outcome.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>IndexNow and Bing SEO for WordPress: Faster Discovery Beyond Google</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/indexnow-bing-seo-wordpress-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/indexnow-bing-seo-wordpress-guide/</id>
+    <updated>2026-12-28T12:00:00+05:00</updated>
+    <summary>IndexNow lets WordPress notify Bing and other participating engines about changed URLs, while sitemaps and quality still decide what gets indexed.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Local SEO Reviews for WordPress: Earn, Reply and Showcase Trust</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-local-seo-reviews-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-local-seo-reviews-guide/</id>
+    <updated>2026-12-28T12:00:00+05:00</updated>
+    <summary>A practical guide to earning honest local reviews, replying well, and showcasing them on WordPress without gating, incentives or misleading schema.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WooCommerce Taxes Explained: Rates, Classes and Checkout Display</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/woocommerce-taxes-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/woocommerce-taxes-guide/</id>
+    <updated>2026-12-28T12:00:00+05:00</updated>
+    <summary>A practical guide to WooCommerce tax classes, rates, shipping tax and checkout display settings.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WooCommerce Subscriptions: Recurring Revenue Without the Headaches</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/woocommerce-subscriptions-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/woocommerce-subscriptions-guide/</id>
+    <updated>2026-12-28T12:00:00+05:00</updated>
+    <summary>A practical guide to WooCommerce Subscriptions, automatic renewals, failed payment handling and customer self-service.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>Interaction to Next Paint (INP) on WordPress: Find and Fix Slow Clicks</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-inp-optimization-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-inp-optimization-guide/</id>
+    <updated>2026-12-28T12:00:00+05:00</updated>
+    <summary>A practical WordPress guide to finding slow interactions, reducing long tasks, and measuring INP with field and lab data.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
+  <entry>
+    <title>WordPress Privacy and Cookie Consent: A Practical, Honest Setup</title>
+    <link href="https://wajihshaikh.github.io/portfolio/blog/wordpress-privacy-cookie-consent-guide/"/>
+    <id>https://wajihshaikh.github.io/portfolio/blog/wordpress-privacy-cookie-consent-guide/</id>
+    <updated>2026-12-28T12:00:00+05:00</updated>
+    <summary>A practical WordPress setup for privacy pages, cookie consent, data requests, forms, and third-party embeds without dark patterns.</summary>
+    <author><name>Wajih Shaikh</name></author>
+  </entry>
   <entry>
     <title>Elementor Global Styles: Build a Design System That Stays Consistent</title>
     <link href="https://wajihshaikh.github.io/portfolio/blog/elementor-global-styles-design-system-guide/"/>
